@@ -6,5 +6,5 @@ Repositório dedicado aos exercícios, listas de problemas, experimentos computa
 * **Representação numérica e erros:** ponto flutuante (`float32` vs. `float64`), arredondamento, truncamento, propagação de erros e estabilidade numérica.
 * **Zeros de funções (equações não lineares):** bisseção, ponto fixo, Newton-Raphson e secante.
 * **Sistemas lineares:** métodos diretos (eliminação de Gauss, decomposição LU) e iterativos (Gauss-Seidel) e condicionamento.
-* **Interpolação e ajuste de curvas:** polinômios de Lagrange, diferenças divididas de Newton, splines e mínimos quadrados.
-* **Integração e diferenciação numérica:** regras dos trapézios, Simpson, quadraturas e aproximação de derivadas.
+* **Interpolação e ajuste de curvas:** polinômios de Lagrange, diferenças divididas de Newton e splines.
+* **Integração e diferenciação numérica:** regras dos trapézios e Simpson.
